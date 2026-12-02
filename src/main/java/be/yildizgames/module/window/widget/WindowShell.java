@@ -15,11 +15,11 @@
 
 package be.yildizgames.module.window.widget;
 
+import be.yildizgames.common.input.KeyboardListener;
 import be.yildizgames.module.coordinates.Coordinates;
 import be.yildizgames.module.coordinates.Position;
 import be.yildizgames.module.coordinates.Size;
 import be.yildizgames.module.window.audio.AudioEffect;
-import be.yildizgames.module.window.input.KeyboardListener;
 import be.yildizgames.module.window.screen.ScreenSize;
 
 import java.io.IOException;

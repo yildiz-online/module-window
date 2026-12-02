@@ -14,6 +14,7 @@ package be.yildizgames.module.window.widget;
 
 import be.yildizgames.module.color.Color;
 import be.yildizgames.module.coordinates.ParentRelativePosition;
+import be.yildizgames.module.window.widget.experimental.WindowWebview;
 
 /**
  * @author Grégory Van den Borre
@@ -47,6 +48,8 @@ public interface WindowPopup {
     WindowImage createImage(String image);
 
     WindowCheckBox createCheckBox();
+
+    WindowWebview createWebView();
 
     WindowPopup setPosition(ParentRelativePosition parentRelativePosition);
 

@@ -26,7 +26,7 @@
 
 package be.yildizgames.module.window.widget;
 
-import be.yildizgames.module.window.input.MouseLeftClickListener;
+import be.yildizgames.common.input.MouseListener;
 
 /**
  * A native widget button.
@@ -40,7 +40,7 @@ public interface WindowButton extends WindowWidget<WindowButton> {
      * @param l Listener to invoke.
      * @return This object for chaining.
      */
-    WindowButton addMouseLeftClickListener(MouseLeftClickListener l);
+    WindowButton addMouseLeftClickListener(MouseListener l);
 
     WindowButton setBackground(String image);
 

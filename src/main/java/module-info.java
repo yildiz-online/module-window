@@ -19,6 +19,7 @@ open module be.yildizgames.module.window {
 
     requires be.yildizgames.common.util;
     requires java.desktop;
+    requires be.yildizgames.common.input;
 
     exports be.yildizgames.module.color;
     exports be.yildizgames.module.coordinates;

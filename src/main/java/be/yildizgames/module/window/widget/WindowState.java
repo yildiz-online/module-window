@@ -1,6 +1,7 @@
 package be.yildizgames.module.window.widget;
 
 import be.yildizgames.module.color.Color;
+import be.yildizgames.module.window.widget.experimental.WindowWebview;
 
 import java.util.Optional;
 
@@ -46,4 +47,5 @@ public interface WindowState extends WindowWidgetCreator {
 
     String getId();
 
+    Optional<WindowWebview> findWebView(String id);
 }

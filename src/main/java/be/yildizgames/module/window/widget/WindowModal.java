@@ -26,7 +26,7 @@
 
 package be.yildizgames.module.window.widget;
 
-import be.yildizgames.module.window.input.MouseLeftClickListener;
+import be.yildizgames.common.input.MouseListener;
 
 /**
  * A native widget modal window.
@@ -40,7 +40,7 @@ public interface WindowModal {
      * @param l Listener to invoke [not null].
      * @return This object for chaining [not null].
      */
-    WindowModal addMouseLeftClickListener(MouseLeftClickListener l);
+    WindowModal addMouseLeftClickListener(MouseListener l);
 
     /**
      * Set the modal window title.
