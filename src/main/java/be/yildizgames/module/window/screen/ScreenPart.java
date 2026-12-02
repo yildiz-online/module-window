@@ -16,7 +16,6 @@
 package be.yildizgames.module.window.screen;
 
 import be.yildizgames.common.util.Checker;
-import be.yildizgames.module.window.input.MousePosition;
 
 /**
  * Different virtual part of the screen.
@@ -80,12 +79,11 @@ public enum ScreenPart {
      * Retrieve the screen part containing the given position.
      *
      * @param res      Rectangle with the screen size.
-     * @param position Position to check.
+     * @param x Left position to check.
+     * @param y Top position to check.
      * @return The screen part where the given position is.
      */
-    public static ScreenPart getFromPosition(ScreenSize res, final MousePosition position) {
-        final int x = position.getX();
-        final int y = position.getY();
+    public static ScreenPart getFromPosition(ScreenSize res, int x, int y) {
         final boolean centerX = Checker.inRange(x, ScreenPart.BORDER_SIZE, res.width - ScreenPart.BORDER_SIZE);
         final boolean centerY = Checker.inRange(y, ScreenPart.BORDER_SIZE, res.height - ScreenPart.BORDER_SIZE);
         if (centerX && centerY) {

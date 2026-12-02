@@ -16,11 +16,10 @@
 package be.yildizgames.module.window.dummy;
 
 import be.yildizgames.module.window.BaseWindowEngine;
-import be.yildizgames.module.window.screen.Cursor;
 import be.yildizgames.module.window.RegisteredView;
-import be.yildizgames.module.window.screen.ScreenSize;
 import be.yildizgames.module.window.WindowThreadManager;
-import be.yildizgames.module.window.input.WindowInputListener;
+import be.yildizgames.module.window.screen.Cursor;
+import be.yildizgames.module.window.screen.ScreenSize;
 import be.yildizgames.module.window.util.image.ImageResizeChecker;
 
 /**
@@ -97,12 +96,6 @@ public class DummyWindowEngine implements BaseWindowEngine {
 
     @Override
     public final DummyWindowEngine deleteLoadingResources() {
-        return this;
-    }
-
-
-    @Override
-    public final DummyWindowEngine registerInput(WindowInputListener listener) {
         return this;
     }
 

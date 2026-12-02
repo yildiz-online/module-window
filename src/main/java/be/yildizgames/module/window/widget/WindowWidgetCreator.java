@@ -1,7 +1,7 @@
 package be.yildizgames.module.window.widget;
 
+import be.yildizgames.common.input.KeyboardListener;
 import be.yildizgames.module.coordinates.Coordinates;
-import be.yildizgames.module.window.input.KeyboardListener;
 import be.yildizgames.module.window.widget.keyboard.KeyboardLayout;
 import be.yildizgames.module.window.widget.keyboard.VirtualKeyboard;
 

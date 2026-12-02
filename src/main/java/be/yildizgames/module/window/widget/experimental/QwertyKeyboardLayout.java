@@ -25,7 +25,7 @@
 package be.yildizgames.module.window.widget.experimental;
 
 
-import be.yildizgames.module.window.input.Key;
+import be.yildizgames.common.input.KeyboardInput;
 
 /**
  * @author Grégory Van den Borre
@@ -35,36 +35,36 @@ class QwertyKeyboardLayout extends BaseKeyboardLayout {
     QwertyKeyboardLayout() {
         super(new KeyboardLayoutKey[][]{
                 {
-                        new KeyboardLayoutKey("`", "~", Key.BACK_QUOTE),
-                        new KeyboardLayoutKey("1", "!", Key.DIGIT1),
-                        new KeyboardLayoutKey("2", "@", Key.DIGIT2),
-                        new KeyboardLayoutKey("3", "#", Key.DIGIT3),
-                        new KeyboardLayoutKey("4", "$", Key.DIGIT4),
-                        new KeyboardLayoutKey("5", "%", Key.DIGIT5),
-                        new KeyboardLayoutKey("6", "^", Key.DIGIT6),
-                        new KeyboardLayoutKey("7", "&", Key.DIGIT7),
-                        new KeyboardLayoutKey("8", "*", Key.DIGIT8),
-                        new KeyboardLayoutKey("9", "(", Key.DIGIT9),
-                        new KeyboardLayoutKey("0", ")", Key.DIGIT0),
-                        new KeyboardLayoutKey("-", "_", Key.SUBTRACT),
-                        new KeyboardLayoutKey("=", "+", Key.EQUALS)
+                        new KeyboardLayoutKey("`", "~", KeyboardInput.BACK_QUOTE),
+                        new KeyboardLayoutKey("1", "!", KeyboardInput.DIGIT1),
+                        new KeyboardLayoutKey("2", "@", KeyboardInput.DIGIT2),
+                        new KeyboardLayoutKey("3", "#", KeyboardInput.DIGIT3),
+                        new KeyboardLayoutKey("4", "$", KeyboardInput.DIGIT4),
+                        new KeyboardLayoutKey("5", "%", KeyboardInput.DIGIT5),
+                        new KeyboardLayoutKey("6", "^", KeyboardInput.DIGIT6),
+                        new KeyboardLayoutKey("7", "&", KeyboardInput.DIGIT7),
+                        new KeyboardLayoutKey("8", "*", KeyboardInput.DIGIT8),
+                        new KeyboardLayoutKey("9", "(", KeyboardInput.DIGIT9),
+                        new KeyboardLayoutKey("0", ")", KeyboardInput.DIGIT0),
+                        new KeyboardLayoutKey("-", "_", KeyboardInput.SUBTRACT),
+                        new KeyboardLayoutKey("=", "+", KeyboardInput.EQUALS)
                 },
                 {
                         Q, W, E, R, T, Y, U, I, O, P,
-                        new KeyboardLayoutKey("[", "{", Key.OPEN_BRACKET),
-                        new KeyboardLayoutKey("]", "}", Key.CLOSE_BRACKET),
-                        new KeyboardLayoutKey("\\", "|", Key.BACK_SLASH)
+                        new KeyboardLayoutKey("[", "{", KeyboardInput.OPEN_BRACKET),
+                        new KeyboardLayoutKey("]", "}", KeyboardInput.CLOSE_BRACKET),
+                        new KeyboardLayoutKey("\\", "|", KeyboardInput.BACK_SLASH)
                 },
                 {
                         A, S, D, F, G, H, J, K, L,
-                        new KeyboardLayoutKey(";", ":", Key.SEMICOLON),
-                        new KeyboardLayoutKey("'", "\"", Key.QUOTE)
+                        new KeyboardLayoutKey(";", ":", KeyboardInput.SEMICOLON),
+                        new KeyboardLayoutKey("'", "\"", KeyboardInput.QUOTE)
                 },
                 {
                         Z, X, C, V, B, N, M,
-                        new KeyboardLayoutKey(",", "<", Key.COMMA),
-                        new KeyboardLayoutKey(".", ">", Key.PERIOD),
-                        new KeyboardLayoutKey("/", "?", Key.SLASH)
+                        new KeyboardLayoutKey(",", "<", KeyboardInput.COMMA),
+                        new KeyboardLayoutKey(".", ">", KeyboardInput.PERIOD),
+                        new KeyboardLayoutKey("/", "?", KeyboardInput.SLASH)
                 },
                 {
                         SPACE

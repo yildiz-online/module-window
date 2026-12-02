@@ -24,12 +24,12 @@
 
 package be.yildizgames.module.window.widget.experimental;
 
-import be.yildizgames.module.window.input.Key;
+import be.yildizgames.common.input.KeyboardInput;
 
 /**
  * @author Grégory Van den Borre
  */
-public record KeyboardLayoutKey(String unShifted, String shifted, Key code) {
+public record KeyboardLayoutKey(String unShifted, String shifted, KeyboardInput code) {
 
     public boolean isLetter() {
         return this.unShifted.length() == 1 && Character.isLetter(this.unShifted.charAt(0));

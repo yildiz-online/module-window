@@ -25,7 +25,6 @@
 package be.yildizgames.module.window;
 
 import be.yildizgames.module.window.dummy.DummyWindowEngineProvider;
-import be.yildizgames.module.window.input.WindowInputListener;
 import be.yildizgames.module.window.widget.WindowImageProvider;
 
 import java.util.ServiceLoader;
@@ -48,13 +47,6 @@ public interface BaseWindowEngine extends WindowEngine {
      * Delete the resources used when loading the engine.
      */
     BaseWindowEngine deleteLoadingResources();
-
-    /**
-     * Add an input listener to retrieve input event from this window.
-     *
-     * @param listener Listener to add.
-     */
-    BaseWindowEngine registerInput(WindowInputListener listener);
 
     static BaseWindowEngine getEngine() {
         ServiceLoader<WindowEngineProvider> provider = ServiceLoader.load(WindowEngineProvider.class);

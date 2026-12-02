@@ -15,7 +15,7 @@
 
 package be.yildizgames.module.window.widget.experimental;
 
-import be.yildizgames.module.window.input.Key;
+import be.yildizgames.common.input.KeyboardInput;
 import be.yildizgames.module.window.widget.keyboard.KeyboardLayout;
 
 import java.util.Arrays;
@@ -26,33 +26,33 @@ import java.util.List;
  */
 abstract class BaseKeyboardLayout implements KeyboardLayout {
 
-    protected static final KeyboardLayoutKey Q = new KeyboardLayoutKey("q", "Q", Key.Q);
-    protected static final KeyboardLayoutKey W = new KeyboardLayoutKey("w", "W", Key.W);
-    protected static final KeyboardLayoutKey E = new KeyboardLayoutKey("e", "E", Key.E);
-    protected static final KeyboardLayoutKey R = new KeyboardLayoutKey("r", "R", Key.R);
-    protected static final KeyboardLayoutKey T = new KeyboardLayoutKey("t", "T", Key.T);
-    protected static final KeyboardLayoutKey Y = new KeyboardLayoutKey("y", "Y", Key.Y);
-    protected static final KeyboardLayoutKey U = new KeyboardLayoutKey("u", "U", Key.U);
-    protected static final KeyboardLayoutKey I = new KeyboardLayoutKey("i", "I", Key.I);
-    protected static final KeyboardLayoutKey O = new KeyboardLayoutKey("o", "O", Key.O);
-    protected static final KeyboardLayoutKey P = new KeyboardLayoutKey("p", "P", Key.P);
-    protected static final KeyboardLayoutKey A = new KeyboardLayoutKey("a", "A", Key.A);
-    protected static final KeyboardLayoutKey S = new KeyboardLayoutKey("s", "S", Key.S);
-    protected static final KeyboardLayoutKey D = new KeyboardLayoutKey("d", "D", Key.D);
-    protected static final KeyboardLayoutKey F = new KeyboardLayoutKey("f", "F", Key.F);
-    protected static final KeyboardLayoutKey G = new KeyboardLayoutKey("g", "G", Key.G);
-    protected static final KeyboardLayoutKey H = new KeyboardLayoutKey("h", "H", Key.H);
-    protected static final KeyboardLayoutKey J = new KeyboardLayoutKey("j", "J", Key.J);
-    protected static final KeyboardLayoutKey K = new KeyboardLayoutKey("k", "K", Key.K);
-    protected static final KeyboardLayoutKey L = new KeyboardLayoutKey("l", "L", Key.L);
-    protected static final KeyboardLayoutKey Z = new KeyboardLayoutKey("z", "Z", Key.Z);
-    protected static final KeyboardLayoutKey X = new KeyboardLayoutKey("x", "X", Key.X);
-    protected static final KeyboardLayoutKey C = new KeyboardLayoutKey("c", "C", Key.C);
-    protected static final KeyboardLayoutKey V = new KeyboardLayoutKey("v", "V", Key.V);
-    protected static final KeyboardLayoutKey B = new KeyboardLayoutKey("b", "B", Key.B);
-    protected static final KeyboardLayoutKey N = new KeyboardLayoutKey("n", "N", Key.N);
-    protected static final KeyboardLayoutKey M = new KeyboardLayoutKey("m", "M", Key.M);
-    protected static final KeyboardLayoutKey SPACE = new KeyboardLayoutKey(" ", " ", Key.SPACE);
+    protected static final KeyboardLayoutKey Q = new KeyboardLayoutKey("q", "Q", KeyboardInput.Q);
+    protected static final KeyboardLayoutKey W = new KeyboardLayoutKey("w", "W", KeyboardInput.W);
+    protected static final KeyboardLayoutKey E = new KeyboardLayoutKey("e", "E", KeyboardInput.E);
+    protected static final KeyboardLayoutKey R = new KeyboardLayoutKey("r", "R", KeyboardInput.R);
+    protected static final KeyboardLayoutKey T = new KeyboardLayoutKey("t", "T", KeyboardInput.T);
+    protected static final KeyboardLayoutKey Y = new KeyboardLayoutKey("y", "Y", KeyboardInput.Y);
+    protected static final KeyboardLayoutKey U = new KeyboardLayoutKey("u", "U", KeyboardInput.U);
+    protected static final KeyboardLayoutKey I = new KeyboardLayoutKey("i", "I", KeyboardInput.I);
+    protected static final KeyboardLayoutKey O = new KeyboardLayoutKey("o", "O", KeyboardInput.O);
+    protected static final KeyboardLayoutKey P = new KeyboardLayoutKey("p", "P", KeyboardInput.P);
+    protected static final KeyboardLayoutKey A = new KeyboardLayoutKey("a", "A", KeyboardInput.A);
+    protected static final KeyboardLayoutKey S = new KeyboardLayoutKey("s", "S", KeyboardInput.S);
+    protected static final KeyboardLayoutKey D = new KeyboardLayoutKey("d", "D", KeyboardInput.D);
+    protected static final KeyboardLayoutKey F = new KeyboardLayoutKey("f", "F", KeyboardInput.F);
+    protected static final KeyboardLayoutKey G = new KeyboardLayoutKey("g", "G", KeyboardInput.G);
+    protected static final KeyboardLayoutKey H = new KeyboardLayoutKey("h", "H", KeyboardInput.H);
+    protected static final KeyboardLayoutKey J = new KeyboardLayoutKey("j", "J", KeyboardInput.J);
+    protected static final KeyboardLayoutKey K = new KeyboardLayoutKey("k", "K", KeyboardInput.K);
+    protected static final KeyboardLayoutKey L = new KeyboardLayoutKey("l", "L", KeyboardInput.L);
+    protected static final KeyboardLayoutKey Z = new KeyboardLayoutKey("z", "Z", KeyboardInput.Z);
+    protected static final KeyboardLayoutKey X = new KeyboardLayoutKey("x", "X", KeyboardInput.X);
+    protected static final KeyboardLayoutKey C = new KeyboardLayoutKey("c", "C", KeyboardInput.C);
+    protected static final KeyboardLayoutKey V = new KeyboardLayoutKey("v", "V", KeyboardInput.V);
+    protected static final KeyboardLayoutKey B = new KeyboardLayoutKey("b", "B", KeyboardInput.B);
+    protected static final KeyboardLayoutKey N = new KeyboardLayoutKey("n", "N", KeyboardInput.N);
+    protected static final KeyboardLayoutKey M = new KeyboardLayoutKey("m", "M", KeyboardInput.M);
+    protected static final KeyboardLayoutKey SPACE = new KeyboardLayoutKey(" ", " ", KeyboardInput.SPACE);
 
     private final KeyboardLayoutKey[][] keys;
 

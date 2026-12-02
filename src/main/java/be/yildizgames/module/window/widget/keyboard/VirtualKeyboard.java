@@ -16,9 +16,9 @@
 
 package be.yildizgames.module.window.widget.keyboard;
 
+import be.yildizgames.common.input.KeyboardInput;
+import be.yildizgames.common.input.KeyboardListener;
 import be.yildizgames.module.color.Color;
-import be.yildizgames.module.window.input.Key;
-import be.yildizgames.module.window.input.KeyboardListener;
 import be.yildizgames.module.window.widget.WindowWidget;
 
 /**
@@ -26,13 +26,13 @@ import be.yildizgames.module.window.widget.WindowWidget;
  */
 public interface VirtualKeyboard extends WindowWidget<VirtualKeyboard> {
 
-    VirtualKeyboard setSize(Key key, int width, int height);
+    VirtualKeyboard setSize(KeyboardInput key, int width, int height);
 
-    VirtualKeyboard setImage(Key key, String image);
+    VirtualKeyboard setImage(KeyboardInput key, String image);
 
-    VirtualKeyboard setColor(Key key, Color color);
+    VirtualKeyboard setColor(KeyboardInput key, Color color);
 
-    VirtualKeyboard press(Key key);
+    VirtualKeyboard press(KeyboardInput key);
 
     VirtualKeyboard setBackground(String image);
 
